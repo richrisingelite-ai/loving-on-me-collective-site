@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capelli Hair Studio — Albuquerque, NM</title>
+<meta name="description" content="Capelli Hair Studio, 5014 Comanche Rd NE, Albuquerque. Cuts, color, balayage, grey blending, extensions. 5.0 stars from 278 Google reviews. Call (505) 888-1480.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --ivory:#FAF6F0; --char:#232323; --gold:#B08D57; --rose:#C4A484; --soft:#EFE7DB; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--ivory);color:var(--char);font-family:'Jost',sans-serif;font-weight:300;line-height:1.65}
+  .ribbon{background:var(--char);color:#fff;text-align:center;font-size:12px;letter-spacing:.18em;text-transform:uppercase;padding:8px 12px}
+  .ribbon b{color:var(--rose)}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;max-width:1080px;margin:0 auto}
+  .logo{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;letter-spacing:.02em}
+  .logo span{color:var(--gold);font-style:italic;font-weight:500}
+  nav{font-size:13px;letter-spacing:.16em;text-transform:uppercase;display:flex;gap:20px}
+  nav span{opacity:.85}
+  .callbtn{background:var(--char);color:#fff;padding:10px 18px;border-radius:999px;font-size:13.5px;letter-spacing:.06em;text-decoration:none;font-weight:500}
+  .hero{max-width:1080px;margin:0 auto;padding:26px 26px 10px;display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+  @media (max-width:820px){.hero{grid-template-columns:1fr}nav{display:none}}
+  .eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:11.5px;color:var(--gold);font-weight:500}
+  h1{font-family:'Playfair Display',serif;font-weight:700;font-size:47px;line-height:1.12;margin-top:12px}
+  h1 em{color:var(--gold);font-weight:500}
+  @media (max-width:560px){h1{font-size:34px}}
+  .hero p{margin-top:14px;font-size:16.5px;max-width:470px}
+  .stars{margin-top:14px;font-size:15px}
+  .stars .st{color:var(--gold);letter-spacing:2px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;letter-spacing:.03em}
+  .btn-dark{background:var(--char);color:#fff}
+  .btn-line{border:1.5px solid var(--char);color:var(--char)}
+  .hero-card{background:linear-gradient(150deg,#2b2b2b,#171717);color:var(--ivory);border-radius:18px;padding:28px;box-shadow:0 22px 44px rgba(35,35,35,.25)}
+  .hero-card .script{font-family:'Playfair Display',serif;font-style:italic;font-size:21px;color:var(--rose)}
+  .hero-card h3{font-family:'Playfair Display',serif;font-size:27px;line-height:1.15;margin-top:6px}
+  .hero-card ul{list-style:none;margin-top:14px;font-size:14.5px}
+  .hero-card li{padding:5px 0 5px 24px;position:relative}
+  .hero-card li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+  section{max-width:1080px;margin:0 auto;padding:34px 26px 4px}
+  h2{font-family:'Playfair Display',serif;font-size:29px;font-weight:700}
+  h2 em{color:var(--gold);font-weight:500}
+  .rule{width:56px;height:3px;background:var(--gold);margin-top:10px;border-radius:2px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+  @media (max-width:820px){.grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid #E7DDCE;border-radius:14px;padding:20px}
+  .card h3{font-size:16.5px;font-weight:600;letter-spacing:.02em}
+  .card p{font-size:14px;color:#5c554b;margin-top:5px}
+  .team{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .team span{background:var(--soft);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:400}
+  .band{background:var(--char);color:var(--ivory);margin-top:36px}
+  .band .in{max-width:1080px;margin:0 auto;padding:30px 26px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media (max-width:700px){.band .in{grid-template-columns:1fr}}
+  .band h2{color:#fff}
+  .band p,.band li{font-size:14.5px;color:#D9D2C6}
+  .band ul{list-style:none}
+  .band li{padding:3px 0}
+  footer{max-width:1080px;margin:0 auto;padding:20px 26px 34px;font-size:13px;color:#7a7264;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="ribbon">Demo preview — a homepage concept built for <b>Capelli Hair Studio</b></div>
+<header>
+  <div class="logo">Capelli <span>Hair Studio</span></div>
+  <nav><span>Services</span><span>Team</span><span>Reviews</span><span>Visit</span></nav>
+  <a class="callbtn" href="tel:+15058881480">Call (505) 888-1480</a>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="eyebrow">Hair Salon · Northeast Heights · Albuquerque</div>
+    <h1>The best value in haircare — <em>and it shows.</em></h1>
+    <p>Cuts, color, balayage, and grey blending from a team clients rave about by name. Friendly chairs, honest prices, and hair you leave obsessed with.</p>
+    <div class="stars"><span class="st">★★★★★</span> <strong>5.0</strong> · 278 Google reviews</div>
+    <div class="cta-row">
+      <a class="btn btn-dark" href="tel:+15058881480">Call to Book</a>
+      <a class="btn btn-line" href="#services">See Services</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="script">walk in ordinary,</div>
+    <h3>Walk out obsessed with your hair.</h3>
+    <ul>
+      <li>Stylists who listen first, then cut</li>
+      <li>Color specialists — balayage to grey blending</li>
+      <li>Men, women &amp; kids welcome</li>
+    </ul>
+  </div>
+</div>
+
+<section id="services">
+  <h2>Services, <em>head to toe</em></h2>
+  <div class="rule"></div>
+  <div class="grid">
+    <div class="card"><h3>Haircuts &amp; Styling</h3><p>Precision cuts and styling for men, women, and children — finished with a blowout you'll want to show off.</p></div>
+    <div class="card"><h3>Color &amp; Balayage</h3><p>Full color, highlights, and hand-painted balayage — from natural sandy brunette to a whole new you.</p></div>
+    <div class="card"><h3>Grey Blending</h3><p>Soft, natural coverage that grows out gracefully — no harsh lines, no high-maintenance schedule.</p></div>
+    <div class="card"><h3>Hair Extensions</h3><p>Length and volume, matched to your hair and your budget — ask for a consultation.</p></div>
+    <div class="card"><h3>Perms &amp; Relaxers</h3><p>Texture services done with care for the health of your hair, start to finish.</p></div>
+    <div class="card"><h3>Treatments &amp; Blowouts</h3><p>Hydrating treatments and relaxing blowouts — grab a coffee next door and make an afternoon of it.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Meet the <em>team</em></h2>
+  <div class="rule"></div>
+  <p style="margin-top:12px;font-size:15px;max-width:640px">The names Albuquerque keeps putting in five-star reviews — led by owner <strong>Gina</strong>:</p>
+  <div class="team"><span>Carin</span><span>Stephanie Martinez</span><span>Jonathan</span><span>Kyleigh</span><span>Shade</span><span>Sylvanna</span></div>
+</section>
+
+<div class="band">
+  <div class="in">
+    <div>
+      <h2>Visit <em>us</em></h2>
+      <p style="margin-top:10px">5014 Comanche Rd NE<br>Albuquerque, NM 87110<br><br>Call or text to book: <strong style="color:#fff">(505) 888-1480</strong></p>
+    </div>
+    <div>
+      <h2>Hours</h2>
+      <ul style="margin-top:10px">
+        <li>Monday – Friday · 10:00 AM – 5:00 PM</li>
+        <li>Saturday · 8:00 AM – 6:00 PM</li>
+        <li>Sunday · 9:00 AM – 6:00 PM</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>© Capelli Hair Studio — Albuquerque, NM</span>
+  <span>Demo concept prepared by Loving On Me Collective</span>
+</footer>
+</body>
+</html>
