@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aztec Mechanical — Albuquerque, NM · Since 1977</title>
+<meta name="description" content="Aztec Mechanical in Albuquerque, NM. Heating, cooling, boilers, plumbing and design/build mechanical services across Central New Mexico since 1977. Service & repairs: (505) 884-2770.">
+<style>
+  :root{
+    --steel:#33424F; --steel-dark:#22303B; --teal:#0E7C7B; --teal-soft:#3AA6A5;
+    --paper:#F4F7F8; --ink:#2B343B; --muted:#5D6B74; --line:#D8E1E5; --accent:#E8A33D;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+  .demo-bar{background:var(--steel-dark);color:#D7E3E6;text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 12px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 0 4px;gap:12px;flex-wrap:wrap}
+  .logo{font-size:23px;font-weight:800;color:var(--steel-dark);letter-spacing:.01em}
+  .logo span{color:var(--teal)}
+  .logo small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.26em;color:var(--teal);text-transform:uppercase;margin-top:2px}
+  .call-btn{background:var(--teal);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:11px 18px;border-radius:8px}
+  .hero{margin-top:18px;background:linear-gradient(135deg,#22303B 0%,#33424F 55%,#0E7C7B 130%);border-radius:16px;padding:50px 34px;color:#EDF3F4;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(58,166,165,.45),rgba(58,166,165,0) 70%)}
+  .hero .kicker{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--teal-soft)}
+  .hero h1{font-weight:800;font-size:36px;line-height:1.2;margin-top:12px;max-width:580px}
+  .hero p{margin-top:14px;font-size:16.5px;color:#D3DEE1;max-width:540px}
+  .hero .cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+  .btn{display:inline-block;padding:13px 24px;border-radius:8px;font-weight:700;font-size:15.5px;text-decoration:none}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-ghost{border:1.5px solid #9FB4BB;color:#EDF3F4}
+  .hero .emergency{margin-top:18px;font-size:14px;color:#B9CBD0;position:relative;z-index:1}
+  .hero .emergency a{color:#fff;font-weight:700;text-decoration:none}
+  .rating{display:flex;align-items:center;gap:10px;margin:22px 2px 0;font-size:15px;color:var(--muted)}
+  .stars{color:var(--accent);font-size:18px;letter-spacing:2px}
+  section{padding:30px 0 6px}
+  h2{font-weight:800;font-size:24px;color:var(--steel-dark);margin-bottom:6px}
+  .rule{width:44px;height:3px;background:var(--teal);border-radius:2px;margin:10px 0 16px}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  @media (max-width:680px){.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:28px}.hero{padding:38px 24px}}
+  @media (max-width:440px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+  .card h3{font-size:16px;color:var(--steel-dark);margin-bottom:6px}
+  .card p{font-size:14px;color:var(--muted)}
+  .about{background:#E3ECEE;border-radius:14px;padding:24px;display:flex;gap:18px;align-items:flex-start}
+  .about .monogram{flex:0 0 auto;width:58px;height:58px;border-radius:50%;background:var(--steel-dark);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+  .about p{font-size:15.5px;color:#37434B}
+  .area{margin:28px 0 6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;text-align:center}
+  .area .towns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+  .area .towns span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;color:var(--steel);font-weight:600}
+  .band{margin:28px 0 6px;background:var(--steel-dark);border-radius:14px;padding:28px;text-align:center;color:#EAF1F2}
+  .band h2{color:#fff}
+  .band p{color:#B9CBD0;font-size:15.5px;margin-bottom:18px}
+  .visit{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+  .visit .card{flex:1;min-width:230px}
+  footer{padding:26px 0 38px;text-align:center;font-size:13.5px;color:var(--muted)}
+  footer strong{color:var(--steel-dark)}
+  footer .credit{margin-top:8px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="demo-bar">DEMO PREVIEW — a refreshed homepage concept built for Aztec Mechanical</div>
+<div class="wrap">
+  <header>
+    <div class="logo">AZTEC <span>MECHANICAL</span><small>Heating · Cooling · Plumbing · Since 1977</small></div>
+    <a class="call-btn" href="tel:+15058842770">Call (505) 884-2770</a>
+  </header>
+
+  <div class="hero">
+    <div class="kicker">Serving Albuquerque &amp; Santa Fe Since 1977</div>
+    <h1>HVAC Expertise. Comfort Guaranteed.</h1>
+    <p>Proudly serving New Mexico&rsquo;s homes and businesses for nearly 50 years — heating, cooling, boilers, plumbing, and design/build mechanical work across Central New Mexico.</p>
+    <div class="cta">
+      <a class="btn btn-teal" href="tel:+15058842770">Schedule service: (505) 884-2770</a>
+      <a class="btn btn-ghost" href="#services">See services</a>
+    </div>
+    <p class="emergency">24-hour emergency service: <a href="tel:+15059917395">(505) 991-7395</a></p>
+  </div>
+
+  <div class="rating"><span class="stars">★★★★★</span><span><strong>4.6</strong> · 35 Google reviews</span></div>
+
+  <section id="services">
+    <h2>What we do</h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <div class="card"><h3>Residential HVAC</h3><p>Refrigerated air conditioning, evaporative coolers, heating and ventilation — keeping New Mexico homes comfortable year-round, from single-family homes to multi-unit residences.</p></div>
+      <div class="card"><h3>Commercial HVAC</h3><p>Heating, cooling, and ventilation for offices, retail, warehouses, and industrial facilities — installed and maintained to maximize efficiency and minimize downtime.</p></div>
+      <div class="card"><h3>Design &amp; Installation</h3><p>Design/build specialists for new construction and upgrades, including building automation systems (BAS) and controls — one point of accountability from scope to budget.</p></div>
+      <div class="card"><h3>Service &amp; Repairs</h3><p>Air conditioning and heating units can break down at any moment. Aztec offers 24-hour service and repair, with 24/7 heater repair and maintenance across New Mexico.</p></div>
+      <div class="card"><h3>Boiler Install &amp; Repairs</h3><p>Service and installation for all boiler types — fast assessments and reliable repairs to keep your system running smoothly.</p></div>
+      <div class="card"><h3>Plumbing &amp; Property Management</h3><p>Plumbing for minor repairs and installations — water heaters, faucets, sinks, toilets, and disposals — plus maintenance agreements that cover every unit a property manager runs.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Family-led since 1977</h2>
+    <div class="rule"></div>
+    <div class="about">
+      <div class="monogram">AM</div>
+      <p>Aztec started in 1977 as a sheet metal contracting business founded by <strong>Nansi Martin</strong> and grew into full-scale mechanical contracting — HVAC piping and design/build included. Today it is led by the next generation of the family: <strong>Rich Apodaca</strong>, President, and <strong>Celissa Apodaca</strong>, Vice President of Operations — carrying forward a legacy of craftsmanship and care, helping property managers and homeowners keep every unit running smoothly, no matter what the New Mexico weather brings.</p>
+    </div>
+  </section>
+
+  <div class="area">
+    <h2>Serving Central New Mexico</h2>
+    <p style="color:var(--muted);font-size:15px">From Albuquerque to Espa&ntilde;ola, and Gallup to Santa Rosa.</p>
+    <div class="towns"><span>Albuquerque</span><span>Rio Rancho</span><span>Santa Fe</span><span>Espa&ntilde;ola</span><span>Gallup</span><span>Santa Rosa</span><span>Bernalillo</span><span>Belen</span><span>Los Alamos</span></div>
+  </div>
+
+  <div class="visit">
+    <div class="card"><h3>Visit</h3><p>Aztec Mechanical, Inc.<br>2509 Comanche Rd NE<br>Albuquerque, NM 87107</p></div>
+    <div class="card"><h3>Office hours</h3><p>Monday – Friday<br>8:00 AM – 5:00 PM MST<br>Emergencies: 24 hours, (505) 991-7395</p></div>
+    <div class="card"><h3>What clients say</h3><p>&ldquo;The project was safe, on time, and successful&hellip; Aztec Mechanical was an invaluable asset on this project team.&rdquo; — Colton J. Greenlee, Western Builders of Amarillo, Inc. (Blue Cross Blue Shield RTU replacement)</p></div>
+  </div>
+
+  <div class="band">
+    <h2>One call. Every unit covered.</h2>
+    <p>Installation, maintenance, and repair for the homes and buildings you count on.</p>
+    <a class="btn btn-teal" href="tel:+15058842770">Call (505) 884-2770</a>
+  </div>
+
+  <footer>
+    <strong>Aztec Mechanical, Inc.</strong> · 2509 Comanche Rd NE, Albuquerque, NM 87107 · Service &amp; Repairs (505) 884-2770 · 24-Hour Emergency (505) 991-7395 · License #13526
+    <div class="credit">Demo concept prepared by Loving On Me Collective</div>
+  </footer>
+</div>
+</body>
+</html>

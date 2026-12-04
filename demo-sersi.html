@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sersi Beauty — Albuquerque, NM</title>
+<meta name="description" content="Sersi Beauty in Albuquerque, NM. Classic, hybrid, volume and anime lash extensions by Reyn. Book online or call (505) 800-1519.">
+<style>
+  :root{
+    --cream:#FBF7F3; --blush:#F4E6DD; --plum:#432A3A; --plum-deep:#2E1B27;
+    --rose:#B76E79; --rose-soft:#D8A7AC; --ink:#3A2C33; --muted:#7A6670; --line:#EAD9D2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  .demo-bar{background:var(--plum-deep);color:#F2E3DC;text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 12px}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 0 4px}
+  .logo{font-family:Georgia,"Times New Roman",serif;font-size:21px;color:var(--plum);letter-spacing:.02em}
+  .logo small{display:block;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;font-size:10.5px;letter-spacing:.28em;color:var(--rose);text-transform:uppercase;margin-top:2px}
+  .call-btn{background:var(--plum);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:11px 18px;border-radius:999px}
+  .hero{margin-top:18px;background:linear-gradient(135deg,#2E1B27 0%,#432A3A 55%,#6E4457 100%);border-radius:20px;padding:52px 34px;color:#FBF1EC;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(216,167,172,.5),rgba(216,167,172,0) 70%)}
+  .hero .kicker{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose-soft)}
+  .hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:37px;line-height:1.22;margin-top:12px;max-width:560px}
+  .hero p{margin-top:14px;font-size:16.5px;color:#EFDBD5;max-width:520px}
+  .hero .cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+  .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none}
+  .btn-rose{background:var(--rose);color:#fff}
+  .btn-ghost{border:1.5px solid #D9B8BC;color:#F7E9E4}
+  .rating{display:flex;align-items:center;gap:10px;margin:22px 2px 0;font-size:15px;color:var(--muted)}
+  .stars{color:var(--rose);font-size:18px;letter-spacing:2px}
+  section{padding:30px 0 6px}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:25px;color:var(--plum);margin-bottom:6px}
+  .rule{width:44px;height:3px;background:var(--rose);border-radius:2px;margin:10px 0 16px}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  @media (max-width:680px){.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:29px}.hero{padding:38px 24px}}
+  @media (max-width:440px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card h3{font-size:16px;color:var(--plum);margin-bottom:6px}
+  .card p{font-size:14px;color:var(--muted)}
+  .card .price{display:block;margin-top:10px;font-weight:700;font-size:14.5px;color:var(--rose)}
+  .about{background:var(--blush);border-radius:16px;padding:24px;display:flex;gap:18px;align-items:flex-start}
+  .about .monogram{flex:0 0 auto;width:58px;height:58px;border-radius:50%;background:var(--plum);color:var(--rose-soft);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:20px}
+  .about p{font-size:15.5px;color:#4A3540}
+  .visit{font-size:15px;color:var(--muted)}
+  .visit strong{color:var(--plum)}
+  .band{margin:28px 0 6px;background:var(--plum);border-radius:16px;padding:28px;text-align:center;color:#F7ECE7}
+  .band h2{color:#fff}
+  .band p{color:#E4CBC4;font-size:15.5px;margin-bottom:18px}
+  .band .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  footer{padding:26px 0 38px;text-align:center;font-size:13.5px;color:var(--muted)}
+  footer strong{color:var(--plum)}
+  footer .credit{display:block;margin-top:8px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="demo-bar">DEMO PREVIEW — a homepage concept built for Sersi Beauty</div>
+<div class="wrap">
+  <header>
+    <div class="logo">Sersi Beauty<small>Lash Studio · Albuquerque</small></div>
+    <a class="call-btn" href="tel:+15058001519">Call (505) 800-1519</a>
+  </header>
+
+  <div class="hero">
+    <div class="kicker">Lash Extensions · Northeast Albuquerque</div>
+    <h1>Lashes made for your eyes — and no one else’s.</h1>
+    <p>Classic, hybrid, volume, and anime sets, applied one natural lash at a time and styled around the look you actually want to wake up in.</p>
+    <div class="cta">
+      <a class="btn btn-rose" href="https://sersibeautyy.glossgenius.com">Book online</a>
+      <a class="btn btn-ghost" href="#services">See services &amp; prices</a>
+    </div>
+  </div>
+
+  <div class="rating"><span class="stars">★★★★★</span><span><strong>5.0</strong> from 4 reviews on GlossGenius</span></div>
+
+  <section id="services">
+    <h2>Services &amp; prices</h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <div class="card"><h3>Classic Full Set</h3><p>A 1-to-1 technique — one synthetic lash on each natural lash — for a natural, mascara-like look.</p><span class="price">$115 · 3 hrs</span></div>
+      <div class="card"><h3>Hybrid Full Set</h3><p>A 50/50 mix of classic and volume lashes applied to your natural lashes, for a soft, wispy finish.</p><span class="price">$140 · 3 hrs</span></div>
+      <div class="card"><h3>Volume Full Set</h3><p>Hand-made fans of multiple lashes on each natural lash — a dark, full, strip-lash look.</p><span class="price">$160 · 3 hrs</span></div>
+      <div class="card"><h3>Anime Lash Set</h3><p>A stylized set designed to mimic the long, spiky, dramatic lashes of anime and manga characters.</p><span class="price">$120 · 3 hrs</span></div>
+      <div class="card"><h3>Lash Fills</h3><p>Keep your set fresh — 90-minute fill appointments, priced by your set. Book the fill that matches your lashes.</p><span class="price">From $35 · 90 min</span></div>
+      <div class="card"><h3>Foreign Fill</h3><p>New extensions applied to a set originally done by a different artist or salon.</p><span class="price">$85 · 2 hrs</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Meet your lash artist</h2>
+    <div class="rule"></div>
+    <div class="about">
+      <div class="monogram">R</div>
+      <p><strong>Reyn</strong> is the lash artist behind Sersi Beauty — a professional lash artist based in Albuquerque, creating custom sets from soft and natural to full and dramatic. Follow along on Instagram at <strong>@sersibeautyy</strong> to see her latest work.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Visit</h2>
+    <div class="rule"></div>
+    <p class="visit"><strong>Sersi Beauty</strong> · 7520 Montgomery Blvd NE Suite C, Albuquerque, NM 87109<br>
+    <strong>Hours:</strong> Mon–Tue 9am–6pm · Wed 9am–7pm · Thu 9am–6pm · Fri 9am–5pm · Sat–Sun closed</p>
+  </section>
+
+  <div class="band">
+    <h2>Ready for your set?</h2>
+    <p>Book your appointment online in a minute — or call with any questions.</p>
+    <div class="cta">
+      <a class="btn btn-rose" href="https://sersibeautyy.glossgenius.com">Book on GlossGenius</a>
+      <a class="btn btn-ghost" href="tel:+15058001519">Call (505) 800-1519</a>
+    </div>
+  </div>
+
+  <footer>
+    <strong>Sersi Beauty</strong> · 7520 Montgomery Blvd NE Suite C, Albuquerque, NM 87109 · (505) 800-1519
+    <span class="credit">Demo concept prepared by Loving On Me Collective</span>
+  </footer>
+</div>
+</body>
+</html>
