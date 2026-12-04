@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxi Lash, LLC — Los Ranchos de Albuquerque, NM</title>
+<meta name="description" content="Luxi Lash, LLC — lash studio by Tasha McPhee in Los Ranchos de Albuquerque. Lash extension appointments and booth rentals. Book online on Vagaro.">
+<style>
+  :root{
+    --porcelain:#FBF7F4; --veil:#F3E9E2; --plum:#3B2A35; --aubergine:#55384A;
+    --rose:#B76E79; --champagne:#C9A227; --ink:#3A3236; --muted:#7A6A70; --line:#E7D8CF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--porcelain);color:var(--ink);line-height:1.6}
+  .demo-bar{background:var(--plum);color:#F1E4DC;text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 12px}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 0 4px}
+  .logo{font-family:Georgia,"Times New Roman",serif;font-size:22px;color:var(--plum);letter-spacing:.03em}
+  .logo small{display:block;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;font-size:10.5px;letter-spacing:.28em;color:var(--rose);text-transform:uppercase;margin-top:2px}
+  .book-btn{background:var(--plum);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:11px 18px;border-radius:999px}
+  .hero{margin-top:18px;background:linear-gradient(135deg,#3B2A35 0%,#55384A 55%,#7A4A5E 100%);border-radius:20px;padding:52px 34px;color:#FAF1EA;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(183,110,121,.55),rgba(183,110,121,0) 70%)}
+  .hero .kicker{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:#E3B7BE}
+  .hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:37px;line-height:1.22;margin-top:12px;max-width:560px}
+  .hero p{margin-top:14px;font-size:16.5px;color:#EFDED8;max-width:520px}
+  .hero .cta{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+  .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none}
+  .btn-rose{background:var(--rose);color:#fff}
+  .btn-ghost{border:1.5px solid #DDBCC0;color:#F7E9E4}
+  section{padding:30px 0 6px}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:25px;color:var(--plum);margin-bottom:6px}
+  .rule{width:44px;height:3px;background:var(--rose);border-radius:2px;margin:10px 0 16px}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  @media (max-width:680px){.grid{grid-template-columns:1fr 1fr}.hero h1{font-size:29px}.hero{padding:38px 24px}}
+  @media (max-width:440px){.grid{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card h3{font-size:16px;color:var(--plum);margin-bottom:6px}
+  .card p{font-size:14px;color:var(--muted)}
+  .card a{color:var(--rose);font-weight:700;text-decoration:none}
+  .about{background:var(--veil);border-radius:16px;padding:24px;display:flex;gap:18px;align-items:flex-start}
+  .about .monogram{flex:0 0 auto;width:58px;height:58px;border-radius:50%;background:var(--plum);color:#E3B7BE;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:20px}
+  .about p{font-size:15.5px;color:#4A3A41}
+  .about a{color:var(--rose);font-weight:700;text-decoration:none}
+  .band{margin:28px 0 6px;background:var(--plum);border-radius:16px;padding:28px;color:#F5E9E2}
+  .band h2{color:#fff;text-align:center}
+  .band .cols{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+  .band .col{min-width:220px;font-size:15px;color:#EAD9D2}
+  .band .col strong{color:#fff;display:block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:6px}
+  .band .cta{text-align:center;margin-top:20px}
+  footer{padding:26px 0 38px;text-align:center;font-size:13.5px;color:var(--muted)}
+  footer strong{color:var(--plum)}
+  footer .credit{margin-top:8px;font-size:12.5px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+<div class="demo-bar">DEMO PREVIEW — a homepage concept built for Luxi Lash</div>
+<div class="wrap">
+  <header>
+    <div class="logo">Luxi Lash<small>Lash Studio · Los Ranchos</small></div>
+    <a class="book-btn" href="https://www.vagaro.com/lashes11">Book on Vagaro</a>
+  </header>
+
+  <div class="hero">
+    <div class="kicker">Lash Studio · Los Ranchos de Albuquerque</div>
+    <h1>Lashes worth waking up to.</h1>
+    <p>A boutique lash studio in Los Ranchos de Albuquerque, where every appointment is booked in a few taps — and every set starts with a lash artist who knows your eyes.</p>
+    <div class="cta">
+      <a class="btn btn-rose" href="https://www.vagaro.com/lashes11">Book your appointment</a>
+      <a class="btn btn-ghost" href="#services">See services</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <h2>Services</h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <div class="card"><h3>Lash Extensions</h3><p>Lash extension appointments with Tasha, an Albuquerque lash artist. See the current service menu and availability on Vagaro.</p></div>
+      <div class="card"><h3>Book Online, Anytime</h3><p>All appointments are booked through Vagaro — pick your service and your time online, no phone tag. <a href="https://www.vagaro.com/lashes11">Book now →</a></p></div>
+      <div class="card"><h3>Booth Rentals</h3><p>Booth rental opportunities at Luxi Lash for beauty professionals. For details, reach out to owner Tasha McPhee.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Meet the owner</h2>
+    <div class="rule"></div>
+    <div class="about">
+      <div class="monogram">TM</div>
+      <p><strong>Tasha McPhee</strong> — owner of Luxi Lash, LLC and the lash artist behind <a href="https://www.instagram.com/luxi_lash_/">@luxi_lash_</a> on Instagram. Her studio is in Los Ranchos de Albuquerque, and her books run through Vagaro — grab your spot online before it fills.</p>
+    </div>
+  </section>
+
+  <div class="band">
+    <h2>Visit the studio</h2>
+    <div class="cols">
+      <div class="col"><strong>Where</strong>6601 4th St NW, Ste A&amp;B<br>Los Ranchos de Albuquerque, NM 87107<br>(505) 264-3578</div>
+      <div class="col"><strong>Hours</strong>Tuesday – Friday · 9:00 AM – 5:00 PM<br>Saturday · 9:00 AM – 2:00 PM</div>
+    </div>
+    <div class="cta"><a class="btn btn-rose" href="https://www.vagaro.com/lashes11">Book on Vagaro</a></div>
+  </div>
+
+  <footer>
+    <strong>Luxi Lash, LLC</strong> · 6601 4th St NW, Ste A&amp;B, Los Ranchos de Albuquerque, NM 87107 · (505) 264-3578
+    <div class="credit">Demo concept prepared by Loving On Me Collective</div>
+  </footer>
+</div>
+</body>
+</html>
