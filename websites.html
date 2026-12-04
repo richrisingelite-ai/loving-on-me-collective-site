@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Websites for Local Businesses — Loving On Me Collective</title>
+<meta name="description" content="The Loving On Me Collective builds clean, fast websites for local businesses — everything in your name. Free homepage demo first. Builds $300–$500, care plan $150/month.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Allura&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{ --pink:#F60D65; --black:#000; --ink:#141414; --grey:#5A5A5A; --line:#E4E4E4; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#fff;color:var(--ink);font-family:'Montserrat',sans-serif;font-weight:300;line-height:1.6}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  .anton{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase}
+  .pink{color:var(--pink)}
+  .eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:12px;font-weight:400}
+  /* header */
+  header{padding:22px 0 14px;border-bottom:3px solid var(--pink);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .brand{font-family:'Anton',sans-serif;font-size:22px;letter-spacing:.03em;color:var(--black)}
+  .tagline{letter-spacing:.34em;font-size:11px;text-transform:uppercase}
+  /* hero */
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:38px 0 8px}
+  @media (max-width:820px){.hero{grid-template-columns:1fr}}
+  h1{font-family:'Anton',sans-serif;font-weight:400;font-size:52px;line-height:1.08;text-transform:uppercase;color:var(--black);margin-top:14px}
+  @media (max-width:560px){h1{font-size:36px}}
+  .sub{margin-top:14px;font-size:16.5px;max-width:480px}
+  .script{font-family:'Allura',cursive;color:var(--pink);font-size:28px;margin-top:10px}
+  .btn{display:inline-block;background:var(--pink);color:#fff;font-weight:800;letter-spacing:.03em;padding:15px 30px;border-radius:8px;text-decoration:none;font-size:17px;box-shadow:6px 6px 0 var(--black);margin-top:18px}
+  .btn:hover{transform:translate(-1px,-1px);box-shadow:7px 7px 0 var(--black)}
+  .freenote{margin-top:12px;font-size:14px;color:var(--grey)}
+  .freenote b{color:var(--black)}
+  /* tilted mockup */
+  .mock-zone{position:relative;padding-top:26px}
+  .crown{position:absolute;top:-14px;right:6px;width:120px;filter:drop-shadow(0 0 10px rgba(246,13,101,.75))}
+  .mock{transform:rotate(3.5deg);border:3px solid var(--black);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 24px 50px rgba(246,13,101,.30)}
+  .mock-bar{background:#0d0d0d;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:8px 14px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+  .mock-bar .book{background:var(--pink);padding:3px 10px;border-radius:4px;font-weight:800}
+  .mock-body{position:relative}
+  .mock-body img{display:block;width:100%;height:auto}
+  .mock-txt{position:absolute;left:16px;bottom:14px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+  .mock-txt .script2{font-family:'Allura',cursive;font-size:20px}
+  .mock-txt .big{font-family:'Anton',sans-serif;font-size:29px;line-height:1.05;text-transform:uppercase}
+  .mock-txt .small{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;margin-top:4px}
+  .mock-txt .booknow{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:11.5px;padding:6px 14px;border-radius:4px;margin-top:8px;letter-spacing:.06em}
+  /* sections */
+  section{padding:34px 0 6px}
+  .sec-head{display:flex;align-items:center;gap:18px}
+  .sec-head h2{font-family:'Anton',sans-serif;font-weight:400;font-size:30px;text-transform:uppercase;color:var(--black);white-space:nowrap}
+  .sec-head .rule{flex:1;height:2px;background:var(--line)}
+  .boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+  @media (max-width:700px){.boxes{grid-template-columns:1fr}}
+  .box{border:2.5px solid var(--black);border-radius:10px;padding:18px;font-family:'Anton',sans-serif;font-size:20px;text-transform:uppercase;line-height:1.2;box-shadow:5px 5px 0 var(--pink)}
+  .gets{display:grid;grid-template-columns:1fr 1fr;gap:8px 30px;margin-top:16px}
+  @media (max-width:700px){.gets{grid-template-columns:1fr}}
+  .get{display:flex;gap:13px;padding:9px 0}
+  .get svg{flex:none;width:30px;height:30px}
+  .get h3{font-size:15.5px;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+  .get p{font-size:13.5px;color:var(--grey)}
+  /* built by us — black band */
+  .band{background:var(--black);color:#fff;margin-top:36px;padding:34px 0 40px}
+  .band h2{font-family:'Anton',sans-serif;font-weight:400;font-size:32px;text-transform:uppercase}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+  @media (max-width:820px){.cards{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.cards{grid-template-columns:1fr}}
+  .card{background:#fff;color:var(--ink);border-radius:12px;overflow:hidden;text-decoration:none;display:block}
+  .card .bar{background:#161616;color:#fff;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;display:flex;justify-content:space-between}
+  .card .body{padding:14px 16px 16px}
+  .card h3{font-family:'Anton',sans-serif;font-weight:400;font-size:18.5px;text-transform:uppercase;line-height:1.15;color:var(--black)}
+  .card p{font-size:13px;color:var(--grey);margin-top:5px}
+  .card .go{color:var(--pink);font-weight:800;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;margin-top:9px;display:inline-block}
+  .card-name{text-align:center;color:#fff;font-size:12px;letter-spacing:.24em;text-transform:uppercase;margin-top:10px}
+  /* prices */
+  .prices{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+  @media (max-width:700px){.prices{grid-template-columns:1fr}}
+  .price{border:2.5px solid var(--black);border-radius:12px;padding:20px 22px}
+  .price.hot{border-color:var(--pink);box-shadow:7px 7px 0 rgba(246,13,101,.28)}
+  .price h3{font-family:'Anton',sans-serif;font-weight:400;font-size:21px;text-transform:uppercase;color:var(--black)}
+  .price .amt{font-family:'Anton',sans-serif;font-size:36px;color:var(--pink);margin:4px 0 8px}
+  .price ul{list-style:none}
+  .price li{padding:4px 0 4px 26px;position:relative;font-size:14.5px}
+  .price li::before{content:"✓";position:absolute;left:0;color:var(--pink);font-weight:800}
+  .price p{font-size:13.5px;color:var(--grey);margin-top:10px}
+  /* how it starts */
+  .starts{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:6px}
+  .starts .txt{font-size:16px}
+  footer{margin-top:40px;border-top:3px solid var(--pink);padding:18px 0 34px;font-size:12.5px;color:var(--grey);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">LOVING ON ME COLLECTIVE</div>
+    <div class="tagline">Truth. Healing. Accountability.</div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Now building <span class="pink" style="font-weight:600">websites for local businesses</span></div>
+      <h1>Your customers are <span class="pink">Googling you.</span> What are they finding?</h1>
+      <p class="sub">We build clean, fast websites for local businesses — everything in <strong>your</strong> name. Your domain, your accounts, your site. We just build it.</p>
+      <div class="script">you're looking at one right now.</div>
+      <a class="btn" href="sms:+15055950239">TEXT (505) 595-0239</a>
+      <p class="freenote">First step: a <b>FREE</b> homepage demo.</p>
+    </div>
+    <div class="mock-zone">
+      <svg class="crown" viewBox="0 0 100 62" fill="none" stroke="#F60D65" stroke-width="5" stroke-linejoin="round"><path d="M6 54 L14 16 L34 38 L50 8 L66 38 L86 16 L94 54 Z"/></svg>
+      <div class="mock">
+        <div class="mock-bar"><span>Beauty Bar</span><span>Home&nbsp;&nbsp;Services&nbsp;&nbsp;About</span><span class="book">Book</span></div>
+        <div class="mock-body">
+          <img src="hero-salon.webp" alt="A salon owner styling a client's hair in her own shop">
+          <div class="mock-txt">
+            <div class="script2">Beauty Bar</div>
+            <div class="big">The<br>Beauty<br>Bar</div>
+            <div class="small">Hair | Lashes | Brows</div>
+            <span class="booknow">BOOK NOW</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><h2>Who this is for</h2><div class="rule"></div></div>
+    <div class="boxes">
+      <div class="box">No website at all</div>
+      <div class="box">An old website</div>
+      <div class="box">A broken or hijacked website</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What you get</h2><div class="rule"></div></div>
+    <div class="gets">
+      <div class="get">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#F60D65" stroke-width="1.8"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M9 20.5h6M12 16.5v4"/></svg>
+        <div><h3>Modern site</h3><p>Clean, mobile-friendly, and easy to use — built around how customers search: services, prices, photos, reviews, tap-to-call.</p></div>
+      </div>
+      <div class="get">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#F60D65" stroke-width="1.8"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <div><h3>Google listing linked</h3><p>Connect your website to your Google Business Profile, so customers land somewhere real.</p></div>
+      </div>
+      <div class="get">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#F60D65" stroke-width="1.8"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/></svg>
+        <div><h3>Everything in your name</h3><p>You own it — your domain, your content, your business. You can remove our access any time.</p></div>
+      </div>
+      <div class="get">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#F60D65" stroke-width="1.8"><path d="M12 3l7.5 3v5.2c0 4.6-3.2 7.9-7.5 9.8-4.3-1.9-7.5-5.2-7.5-9.8V6z"/><path d="M9 11.8l2.2 2.2 3.8-4"/></svg>
+        <div><h3>Security done right</h3><p>A secure, reliable site with essential protection — HTTPS, domain lock, auto-renew, and a saved copy of every version.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="band">
+  <div class="wrap">
+    <h2>Built by <span class="pink">us</span></h2>
+    <div class="cards">
+      <div><a class="card" href="https://thelovingonmecollective.com"><div class="bar"><span>Loving On Me</span><span>● ● ●</span></div><div class="body"><h3>Truth. Healing. Accountability.</h3><p>This very site — brand, shop, and app.</p><span class="go">Visit the site →</span></div></a><div class="card-name">The Loving On Me Collective</div></div>
+      <div><a class="card" href="https://honest1caregivingllc.org"><div class="bar"><span>Honest 1</span><span>● ● ●</span></div><div class="body"><h3>Compassionate in-home care</h3><p>Support for your loved one, at home. Albuquerque &amp; Rio Rancho.</p><span class="go">Visit the site →</span></div></a><div class="card-name">Honest 1 Caregiving</div></div>
+      <div><a class="card" href="https://honest1caregivingllc.org/day-one-home"><div class="bar"><span>Day One</span><span>● ● ●</span></div><div class="body"><h3>Find your next step home</h3><p>An interactive tool that helps families find care after a hospital stay.</p><span class="go">Try the tool →</span></div></a><div class="card-name">Day One Home Finder</div></div>
+      <div><a class="card" href="https://thelovingonmecollective.com/#app"><div class="bar"><span>Daily Companion</span><span>● ● ●</span></div><div class="body"><h3>A companion for the healing days</h3><p>The Daily Companion app — daily support for women healing from toxic relationships.</p><span class="go">See the app →</span></div></a><div class="card-name">The Daily Companion App</div></div>
+      <div><a class="card" href="https://get-on-your-feet-ai-suite.netlify.app"><div class="bar"><span>AI Skills Suite</span><span>● ● ●</span></div><div class="body"><h3>Get on your feet with AI</h3><p>The store page for the AI Skills Suite — five systems that hand you your mornings back.</p><span class="go">Visit the page →</span></div></a><div class="card-name">AI Skills Suite</div></div>
+      <div><div class="card"><div class="bar"><span>ORI Scheduler</span><span>● ● ●</span></div><div class="body"><h3>The 6 a.m. call-out, handled</h3><p>A scheduling system built for a home care agency — watch it work.</p><span class="go">Watch the demo ↓</span></div></div><div class="card-name">ORI Care Scheduler</div></div>
+      <div><div class="card"><div class="bar"><span>ORI AI</span><span>● ● ●</span></div><div class="body"><h3>Automate. Align. Innovate.</h3><p>The Ori AI Consulting website — back online this week.</p><span class="go">Renewing now</span></div></div><div class="card-name">Ori AI Consulting</div></div>
+    </div>
+    <div style="margin-top:22px;max-width:640px">
+      <p style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px">The ORI Care Scheduler — full demo</p>
+      <video controls preload="none" style="width:100%;border-radius:12px;border:2px solid #F60D65;background:#000">
+        <source src="scheduler-demo.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section>
+    <div class="prices">
+      <div class="price">
+        <h3>Own it outright</h3>
+        <div class="amt">$300–$500</div>
+        <ul><li>One-time build</li><li>Your website</li><li>Your domain</li><li>No monthly fee</li></ul>
+        <p>Built inside your own free hosting account. Your only ongoing cost is your domain, about $12/year.</p>
+      </div>
+      <div class="price hot">
+        <h3>We handle everything</h3>
+        <div class="amt">$150/mo</div>
+        <ul><li>We build it</li><li>We host it</li><li>We keep it secure</li><li>We handle updates</li></ul>
+        <p>Hosting, security, backups, and updates done for you. Your domain still stays in your name.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>How it starts</h2><div class="rule"></div></div>
+    <div class="starts">
+      <p class="txt">Your <strong>free homepage demo</strong> comes first — see exactly what your customers would see, before you pay anything.</p>
+      <a class="btn" href="sms:+15055950239" style="margin-top:0">TEXT (505) 595-0239</a>
+    </div>
+    <p style="margin-top:14px;font-size:14.5px;color:var(--grey)">Prefer email? <a href="mailto:so@thelovingonmecollective.com" style="color:var(--pink);font-weight:600">so@thelovingonmecollective.com</a></p>
+  </section>
+
+  <footer>
+    <span>© Loving On Me Collective — websites for local businesses, built by the Collective.</span>
+    <span>Truth. Healing. Accountability.</span>
+  </footer>
+</div>
+</body>
+</html>
